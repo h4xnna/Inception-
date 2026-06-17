@@ -1,3 +1,4 @@
+<img width="628" height="314" alt="Screenshot_20260617_153125" src="https://github.com/user-attachments/assets/02ff145f-b13d-4092-b189-29b18e22d80d" />
 *This project has been created as part of the 42 curriculum by hmimouni.*
 
 # Inception
